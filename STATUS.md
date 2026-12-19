@@ -4,7 +4,7 @@ Read this first. Last updated: 2026-12-19.
 
 ## Now
 
-Only an empty README. The one decision so far: a 3D online game that runs in the browser.
+README has a title and one line: a 3D online game that runs in the browser. Nothing else is built.
 
 ## Next
 
@@ -16,3 +16,4 @@ Before writing code, ask the owner: how a match works, what the AI does, how man
 |---|---|
 | 2026-12-19 | Free agent: an issue titled "Agent: ..." by the owner starts it |
 | 2026-12-19 | Added `CLAUDE.md` and this file |
+| 2026-12-19 | Issue: added one line under the title in README |
