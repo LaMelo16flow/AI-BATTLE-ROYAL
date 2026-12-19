@@ -1,0 +1,17 @@
+# Status
+
+Read this first. Last updated: 2026-12-19.
+
+## Now
+
+Only an empty README. The one decision so far: a 3D online game that runs in the browser.
+
+## Next
+
+Before writing code, ask the owner: how a match works, what the AI does, how many players, art style, and where the online part runs.
+
+## History
+
+| Date | Change |
+|---|---|
+| 2026-12-19 | Added `CLAUDE.md` and this file |
