@@ -14,4 +14,5 @@ Before writing code, ask the owner: how a match works, what the AI does, how man
 
 | Date | Change |
 |---|---|
+| 2026-12-19 | Free agent: an issue titled "Agent: ..." by the owner starts it |
 | 2026-12-19 | Added `CLAUDE.md` and this file |
